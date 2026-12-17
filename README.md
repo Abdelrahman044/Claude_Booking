@@ -1,3 +1,6 @@
+# Claude_Booking
+## Problem
+Currently, students and faculty members face difficulties when trying to book study rooms, labs, or university equipment (such as projectors and laptops). The manual process often leads to double-booking, wasted time checking availability, and lack of clear scheduling records.
 ## Target Users
 - University students (for group projects and study sessions).
 - Faculty members and teaching assistants.
